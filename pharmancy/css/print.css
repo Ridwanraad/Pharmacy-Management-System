@@ -1,0 +1,77 @@
+/* Pharmacy Management System — Print Styles (A4 & 80mm Thermal Receipts) */
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+
+  html, body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #boot-screen,
+  #auth-screen,
+  #app-shell,
+  #modal-root,
+  #toast-root {
+    display: none !important;
+  }
+
+  #print-root {
+    display: block !important;
+    width: 100% !important;
+    color: #000000 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  }
+
+  .print-invoice-a4 {
+    max-width: 190mm;
+    margin: 0 auto;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .print-invoice-thermal {
+    width: 72mm;
+    margin: 0 auto;
+    font-size: 11px;
+    line-height: 1.35;
+    font-family: var(--font-mono, monospace);
+  }
+
+  .print-invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0;
+  }
+
+  .print-invoice-table th,
+  .print-invoice-table td {
+    border-bottom: 1px solid #cbd5e1;
+    padding: 5px 4px;
+    text-align: left;
+  }
+
+  .print-invoice-table th.text-right,
+  .print-invoice-table td.text-right {
+    text-align: right;
+  }
+
+  .print-totals {
+    margin-left: auto;
+    max-width: 260px;
+  }
+
+  .print-divider {
+    border: 0;
+    border-top: 1px dashed #64748b;
+    margin: 8px 0;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
